@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  /* Cream */
+  --color-cream-50: #FFFCF8;
+  --color-cream-100: #FBF6F0;
+  --color-cream-200: #F5EBDF;
+
+  /* Blush */
+  --color-blush-50: #FDF3F4;
+  --color-blush-100: #F7E1E3;
+  --color-blush-200: #F0CDD0;
+  --color-blush-300: #E8B4B8;
+  --color-blush-400: #DB959B;
+
+  /* Sage */
+  --color-sage-50: #F2F6F2;
+  --color-sage-100: #E1EBE2;
+  --color-sage-300: #A9C0AC;
+  --color-sage-500: #7A9A7E;
+  --color-sage-600: #617F65;
+  --color-sage-700: #4C6650;
+
+  /* Berry */
+  --color-berry-500: #7A3B52;
+  --color-berry-600: #5B2A3C;
+  --color-berry-700: #451F2E;
+  --color-berry-800: #33171F;
+
+  /* Gold */
+  --color-gold-300: #E0C47F;
+  --color-gold-400: #D4B05F;
+  --color-gold-500: #C9A24D;
+
+  /* Fonts */
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "Manrope", sans-serif;
+
+  /* Shadows */
+  --shadow-soft: 0 10px 40px -12px rgba(91, 42, 60, 0.15);
+  --shadow-card: 0 6px 24px -8px rgba(91, 42, 60, 0.12);
+
+  /* Animation */
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream-100 text-berry-700 font-body antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-heading text-berry-600;
+  }
+
+  ::selection {
+    @apply bg-blush-300 text-berry-800;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-y {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+}
