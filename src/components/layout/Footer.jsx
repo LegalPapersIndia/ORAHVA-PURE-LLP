@@ -145,7 +145,7 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-white/10">
         <div className="container-x flex flex-col items-center justify-between gap-4 py-5 text-center sm:flex-row sm:text-left">
-          <div className="flex flex-col items-center gap-2 sm:flex-row sm:gap-6">
+          <div className="flex flex-col items-center gap-2 sm:flex-row sm:flex-wrap sm:gap-x-6">
             <p className="text-xs tracking-wide text-cream-100/60">
               &copy; {year} {siteConfig.legalName}. All rights reserved.
             </p>
@@ -155,6 +155,17 @@ export default function Footer() {
             >
               Privacy Policy
             </Link>
+            <p className="text-xs tracking-wide text-cream-100/60">
+              Developed By{" "}
+              <a
+                href="https://www.legalpapersindia.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-colors duration-300 hover:text-gold-300"
+              >
+                Legal Papers India
+              </a>
+            </p>
           </div>
 
           <button
