@@ -92,7 +92,7 @@ export default function ComparePowders() {
                     >
                       <td className="sticky left-0 z-10 bg-cream-50 px-5 py-5 transition-colors duration-300 group-hover:bg-blush-50 sm:px-6">
                         <span className="font-heading text-xl font-semibold text-berry-600 sm:text-2xl">
-                          {product.name.replace(" Powder", "")}
+                          {product.shortName || product.name.replace(" Powder", "")}
                         </span>
                       </td>
 

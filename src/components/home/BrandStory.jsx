@@ -1,24 +1,24 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Leaf, Sparkles, Flower2 } from "lucide-react";
+import { Leaf, Hourglass, HeartHandshake } from "lucide-react";
 import SectionTitle from "../common/SectionTitle";
 import Button from "../common/Button";
 
 const values = [
   {
     icon: Leaf,
-    title: "Purity",
-    text: "Single-ingredient powders with no added colours or fillers.",
+    title: "Honest",
+    text: "Simple ingredients, clearly named. Nothing hidden, nothing added.",
   },
   {
-    icon: Sparkles,
-    title: "Simplicity",
-    text: "Honest, minimal products that fit easily into your daily rituals.",
+    icon: Hourglass,
+    title: "Patient",
+    text: "Dried slowly and ground with care, because rushing shows in the result.",
   },
   {
-    icon: Flower2,
-    title: "Mindful Living",
-    text: "Made with care, to help you slow down and reconnect with nature.",
+    icon: HeartHandshake,
+    title: "Personal",
+    text: "Every order is handled by real people, one message at a time.",
   },
 ];
 
@@ -49,7 +49,7 @@ export default function BrandStory() {
               {!imageFailed ? (
                 <img
                   src="/images/story1.png"
-                  alt="Hands holding a bowl of natural botanical powder"
+                  alt="Fresh green leaves held gently in two hands"
                   loading="lazy"
                   onError={() => setImageFailed(true)}
                   className="h-full w-full object-cover"
@@ -74,10 +74,10 @@ export default function BrandStory() {
               </span>
               <div>
                 <p className="font-heading text-2xl font-semibold leading-none text-berry-600">
-                  5 Powders
+                  5 Simple Powders
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-berry-700/70">
-                  Pure &amp; Botanical
+                  Made in Kolkata
                 </p>
               </div>
             </motion.div>
@@ -88,7 +88,7 @@ export default function BrandStory() {
             <SectionTitle
               align="left"
               eyebrow="Our Story"
-              title="Rooted in Nature, Made with Care"
+              title="Made Slowly, Made Honestly"
             />
 
             <motion.div
@@ -99,15 +99,19 @@ export default function BrandStory() {
               className="mt-6 space-y-4 text-base leading-relaxed text-berry-700/80 sm:text-lg"
             >
               <p>
-                Orahva Pure is a natural wellness brand that celebrates the beauty
-                of nature through premium botanical powders. Every product begins
-                with a simple belief: the purest ingredients need nothing more.
+                It started with one question we all ask in front of a shelf:
+                what is actually in this? We were tired of long ingredient lists
+                and big promises, and we wanted something simple we could trust
+                for our own families.
               </p>
               <p>
-                From the cooling green of neem to the soft blush of rose petals,
-                each powder is carefully prepared to keep its natural colour,
-                aroma and character, so you can bring a little mindful nature into
-                your everyday routine.
+                So we went back to leaves, petals, peels and flowers, dried with
+                patience and ground with care. It takes real effort, and we put
+                in every bit of it, because the people using our powders deserve
+                nothing less.
+              </p>
+              <p className="font-heading text-xl italic text-berry-600 sm:text-2xl">
+                Today it is five simple powders. Tomorrow, a much bigger dream.
               </p>
             </motion.div>
 
@@ -135,7 +139,7 @@ export default function BrandStory() {
 
             <div className="mt-10">
               <Button to="/about" variant="primary" size="lg">
-                Read Our Story
+                Read Our Full Story
               </Button>
             </div>
           </div>

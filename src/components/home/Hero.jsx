@@ -1,21 +1,21 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowRight, MessageCircle, Leaf, Sprout, Flower2 } from "lucide-react";
+import { ArrowRight, MessageCircle, Leaf, Sprout, Heart } from "lucide-react";
 import Button from "../common/Button";
 import { getWhatsAppLink } from "../../config/siteConfig";
 
 const slides = [
-  { src: "/images/hero-1.png", alt: "Botanical powders in ceramic bowls with fresh leaves and petals" },
-  { src: "/images/hero-2.png", alt: "Fresh neem and moringa leaves in soft golden light" },
-  { src: "/images/hero-3.png", alt: "Rose petals and blue butterfly pea flowers with colourful powders" },
+  { src: "/images/hero-1.png", alt: "Simple plant powder pouches beside fresh leaves on a wooden table" },
+  { src: "/images/hero-2.png", alt: "Fresh neem and moringa branches in soft morning light" },
+  { src: "/images/hero-3.png", alt: "Hands holding fresh rose petals and blue butterfly pea flowers" },
 ];
 
 const SLIDE_DURATION = 6500; // ms
 
 const highlights = [
-  { icon: Leaf, label: "100% Natural" },
+  { icon: Leaf, label: "Natural Ingredients" },
   { icon: Sprout, label: "Single Ingredient" },
-  { icon: Flower2, label: "Mindfully Crafted" },
+  { icon: Heart, label: "Made with Care" },
 ];
 
 const fadeUp = (delay = 0) => ({
@@ -69,25 +69,25 @@ export default function Hero() {
             className="mb-5 inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.35em] text-gold-300 sm:text-xs"
           >
             <span className="h-px w-10 bg-gold-400" />
-            Natural Botanical Powders
+            Simple Plant-Based Powders
           </motion.p>
 
           <motion.h1
             {...fadeUp(0.25)}
             className="!text-cream-50 text-[2.6rem] font-semibold leading-[1.08] sm:text-6xl lg:text-7xl"
           >
-            Pure by Nature,
+            Nature,
             <br />
-            <span className="italic text-gold-300">Mindful</span> by Choice
+            Kept <span className="italic text-gold-300">Simple</span>
           </motion.h1>
 
           <motion.p
             {...fadeUp(0.4)}
             className="mt-6 max-w-xl text-base leading-relaxed text-cream-100/85 sm:text-lg"
           >
-            Premium plant-based powders inspired by purity, simplicity and mindful
-            living. Neem, Moringa, Rose, Orange Peel and Blue Pea, carefully
-            prepared from nature to your daily ritual.
+            Neem, Moringa, Rose Petal, Orange Peel and Blue Pea Butterfly Flower
+            powders, made slowly and honestly from plants, so you always know
+            exactly what you are using.
           </motion.p>
 
           <motion.div {...fadeUp(0.55)} className="mt-9 flex flex-col gap-4 sm:flex-row">

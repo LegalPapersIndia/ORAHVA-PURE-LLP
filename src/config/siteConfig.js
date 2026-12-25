@@ -1,24 +1,28 @@
 export const siteConfig = {
   brandName: "Orahva Pure",
   legalName: "Orahva Pure LLP",
-  tagline: "Pure by Nature. Mindful by Choice.",
+  tagline: "Nature, Kept Simple.",
   description:
-    "Orahva Pure is a natural wellness brand offering premium-quality plant-based powders, inspired by purity, simplicity and mindful living.",
+    "Orahva Pure makes simple plant-based powders, prepared slowly and honestly, so you always know exactly what you are using.",
 
   whatsappNumber: "918276068185",
   phoneDisplay: "+91 82760 68185",
 
+  // Partner contact card on the Contact page (shown only when partnerPhone is filled)
+  partnerName: "Partner",
+  partnerPhone: "", // digits only with country code, e.g. "919XXXXXXXXX"
+  partnerPhoneDisplay: "", // e.g. "+91 9XXXX XXXXX"
+
   email: "orahvapure@gmail.com",
   city: "Kolkata, West Bengal",
-  address:
-    "Village - Goyalbati, Ucchepota, Narendrapur, District - South 24 Parganas, Kolkata - 700150",
+  address: "Kolkata, West Bengal",
 
-      // Replace the "#" values with the client's real profile links
+  // Replace these generic links with the client's real profile links
   socialLinks: [
     { name: "Instagram", url: "https://www.instagram.com/" },
     { name: "Facebook", url: "https://www.facebook.com/" },
-    { name: "X", url: "https://x.com/" },
-    { name: "LinkedIn", url: "https://www.linkedin.com/" },
+    // { name: "X", url: "https://x.com/" },
+    // { name: "LinkedIn", url: "https://www.linkedin.com/" },
   ],
 
   navLinks: [
@@ -29,6 +33,8 @@ export const siteConfig = {
   ],
 };
 
-// Pre-filled WhatsApp link banane ka helper
-export const getWhatsAppLink = (message = "Hi, I would like to know more about Orahva Pure products.") =>
+// Helper to build a WhatsApp link with a pre-filled message
+export const getWhatsAppLink = (
+  message = "Hi, I would like to know more about Orahva Pure products."
+) =>
   `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(message)}`;

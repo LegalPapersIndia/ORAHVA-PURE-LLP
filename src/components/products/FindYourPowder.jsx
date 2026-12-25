@@ -103,7 +103,7 @@ function CategoryCard({ category, index }) {
                   to={`/products/${slug}`}
                   className="inline-flex items-center gap-1 rounded-full border border-blush-300 px-3 py-1.5 text-xs font-medium text-berry-600 transition-all duration-300 group-hover:border-gold-400/40 group-hover:text-cream-100 hover:!border-gold-400 hover:!bg-gold-400 hover:!text-berry-800"
                 >
-                  {product.name.replace(" Powder", "")}
+                 {product.shortName || product.name.replace(" Powder", "")}
                   <ArrowUpRight size={12} />
                 </Link>
               );
@@ -155,7 +155,7 @@ export default function FindYourPowder() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10 opacity-[0.25]"
         style={{
-          backgroundImage: "radial-gradient(circle, #E8B4B8 1px, transparent 1px)",
+          backgroundImage: "radial-gradient(circle, #D9C5A0 1px, transparent 1px)",
           backgroundSize: "26px 26px",
         }}
       />

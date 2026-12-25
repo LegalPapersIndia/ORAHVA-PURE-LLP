@@ -20,7 +20,7 @@ export default function FeaturedProducts() {
       <div className="container-x relative">
         <SectionTitle
           eyebrow="Our Collection"
-          title="Pure Botanical Powders"
+          title="Simple Powders, Pure Ingredients"
           subtitle="Each powder is carefully prepared to keep its natural colour, aroma and character. Simple, honest and 100% plant-based."
         />
 

@@ -17,7 +17,7 @@ import { getProductBySlug, getOtherProducts } from "../data/productsData";
 import { getWhatsAppLink } from "../config/siteConfig";
 
 const trustPoints = [
-  { icon: Leaf, label: "100% Natural" },
+  { icon: Leaf, label: "Naturally Made" },
   { icon: Sprout, label: "Single Ingredient" },
   { icon: Flower2, label: "Mindfully Crafted" },
 ];
@@ -110,7 +110,7 @@ export default function ProductDetail() {
 
                 <span className="absolute left-5 top-5 inline-flex items-center gap-1.5 rounded-full bg-cream-50/90 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-berry-600 backdrop-blur-sm">
                   <span className={`h-1.5 w-1.5 rounded-full ${product.accent.dot}`} />
-                  100% Natural
+                  Pure &amp; Natural
                 </span>
               </div>
             </motion.div>

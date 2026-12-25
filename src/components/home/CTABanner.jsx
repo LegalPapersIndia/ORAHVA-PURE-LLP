@@ -40,8 +40,8 @@ export default function CTABanner() {
           </span>
 
           <h2 className="mt-4 text-4xl font-semibold leading-tight !text-cream-50 sm:text-5xl lg:text-6xl">
-            Ready to Experience{" "}
-            <span className="italic text-gold-300">Pure</span> Botanicals?
+            Ready to Try Something{" "}
+            <span className="italic text-gold-300">Pure</span>?
           </h2>
 
           <p className="mt-5 max-w-xl text-base leading-relaxed text-cream-100/80 sm:text-lg">

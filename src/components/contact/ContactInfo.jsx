@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { MapPin, Phone, Mail, MessageCircle } from "lucide-react";
+import { MapPin, Phone, Mail, MessageCircle, Users } from "lucide-react";
 import { siteConfig, getWhatsAppLink } from "../../config/siteConfig";
 
 const cards = [
@@ -9,6 +9,17 @@ const cards = [
     value: siteConfig.phoneDisplay,
     href: `tel:+${siteConfig.whatsappNumber}`,
   },
+  // Partner card is shown only when a partner phone number is set in siteConfig.js
+  ...(siteConfig.partnerPhone
+    ? [
+        {
+          icon: Users,
+          label: siteConfig.partnerName || "Partner",
+          value: siteConfig.partnerPhoneDisplay || siteConfig.partnerPhone,
+          href: `tel:+${siteConfig.partnerPhone}`,
+        },
+      ]
+    : []),
   {
     icon: MessageCircle,
     label: "WhatsApp",
@@ -24,7 +35,7 @@ const cards = [
   },
   {
     icon: MapPin,
-    label: "Address",
+    label: "Location",
     value: siteConfig.address,
   },
 ];

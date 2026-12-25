@@ -1,20 +1,15 @@
-import { motion } from "framer-motion";
 import PageHeader from "../components/common/PageHeader";
 import ContactForm from "../components/contact/ContactForm";
 import ContactInfo from "../components/contact/ContactInfo";
-import { siteConfig } from "../config/siteConfig";
 
 export default function Contact() {
-  const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(
-    siteConfig.address
-  )}&output=embed`;
-
   return (
     <>
       <PageHeader
-  image="/images/header-contact.png"
-  eyebrow="Get in Touch"
-  title="Contact Us"
+        image="/images/header-contact.png"
+        eyebrow="Get in Touch"
+        title="Contact Us"
+        subtitle="Have a question or want to place an order? We would love to hear from you."
       />
 
       <section className="section-y relative overflow-hidden bg-cream-100">
@@ -37,23 +32,6 @@ export default function Contact() {
             {/* Form */}
             <ContactForm />
           </div>
-
-          {/* Map */}
-          <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-60px" }}
-            transition={{ duration: 0.8 }}
-            className="relative mt-10 overflow-hidden rounded-3xl border border-blush-200 shadow-soft"
-          >
-            <iframe
-              title="Orahva Pure location map"
-              src={mapSrc}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              className="h-72 w-full border-0 sm:h-96"
-            />
-          </motion.div>
         </div>
       </section>
     </>

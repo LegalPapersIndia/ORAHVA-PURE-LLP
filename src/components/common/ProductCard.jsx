@@ -45,7 +45,7 @@ export default function ProductCard({ product, index = 0 }) {
         {/* 100% natural badge */}
         <span className="absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-cream-50/90 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-berry-600 backdrop-blur-sm">
           <span className={`h-1.5 w-1.5 rounded-full ${product.accent.dot}`} />
-          100% Natural
+          Pure &amp; Natural
         </span>
       </Link>
 

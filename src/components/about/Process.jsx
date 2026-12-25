@@ -5,7 +5,7 @@ import SectionTitle from "../common/SectionTitle";
 const steps = [
   { icon: Leaf, title: "Selected", text: "Fresh leaves, petals, peels and flowers are carefully chosen." },
   { icon: Sun, title: "Dried", text: "Gently dried to keep their natural colour and aroma." },
-  { icon: Sparkles, title: "Ground", text: "Finely ground into soft, smooth botanical powders." },
+  { icon: Sparkles, title: "Ground", text: "Finely ground into soft, smooth powders." },
   { icon: Package, title: "Packed", text: "Packed with care so it reaches you pure and fresh." },
 ];
 

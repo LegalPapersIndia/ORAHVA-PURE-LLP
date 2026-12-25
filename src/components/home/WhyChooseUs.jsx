@@ -5,8 +5,8 @@ import SectionTitle from "../common/SectionTitle";
 const features = [
   {
     icon: Leaf,
-    title: "100% Pure & Natural",
-    text: "Every powder is made from a single natural ingredient, so you get nothing but pure botanicals.",
+    title: "Pure, Nothing Added",
+    text: "Every powder is made from a single natural ingredient, so you get nothing but the plant itself.",
   },
   {
     icon: ShieldCheck,

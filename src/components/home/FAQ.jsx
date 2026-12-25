@@ -14,7 +14,7 @@ const faqs = [
   {
     question: "Which powders are available?",
     answer:
-      "Currently we offer Neem Powder, Moringa Powder, Rose Petal Powder, Orange Peel Powder and Blue Pea Butterfly Powder. You can see the details of each one on the Products page.",
+      "Currently we offer Neem Powder, Moringa Powder, Rose Petal Powder, Orange Peel Powder and Blue Pea Butterfly Flower Powder. You can see the details of each one on the Products page.",
   },
   {
     question: "How do I place an order?",

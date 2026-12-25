@@ -32,7 +32,7 @@ const sections = [
     title: "5. Third-Party Services",
     content: [
       "Our website uses third-party services such as WhatsApp (for communication), Google Maps (to show our location) and Google Fonts (for typography). These services have their own privacy policies and may collect technical data such as your IP address when you use them.",
-      "Our social media links open external platforms (Instagram, Facebook, X and LinkedIn) that are governed by their own policies.",
+      "Our social media links open external platforms (Instagram and Facebook) that are governed by their own policies.",
     ],
   },
   {

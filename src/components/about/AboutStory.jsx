@@ -1,7 +1,25 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Leaf, Sprout } from "lucide-react";
+import { Leaf, Sprout, Search, Hammer, Compass, Quote } from "lucide-react";
 import SectionTitle from "../common/SectionTitle";
+
+const beats = [
+  {
+    icon: Search,
+    label: "The Problem",
+    text: "Wellness shelves are crowded with long ingredient lists and big promises. Finding something simple you can actually trust is harder than it should be.",
+  },
+  {
+    icon: Hammer,
+    label: "Our Effort",
+    text: "Careful sourcing, patient drying and fine grinding. Slow, honest work, because shortcuts always show in the final product.",
+  },
+  {
+    icon: Compass,
+    label: "Our Vision",
+    text: "To grow into a trusted name in everyday wellness, bringing simple, honest ingredients to homes across India and beyond.",
+  },
+];
 
 export default function AboutStory() {
   const [imageFailed, setImageFailed] = useState(false);
@@ -9,6 +27,7 @@ export default function AboutStory() {
   return (
     <section className="section-y relative overflow-hidden bg-cream-100">
       <div className="pointer-events-none absolute -left-24 top-10 h-72 w-72 rounded-full bg-blush-100/70 blur-3xl" />
+      <div className="pointer-events-none absolute -right-24 bottom-20 h-72 w-72 rounded-full bg-sage-100/60 blur-3xl" />
 
       <div className="container-x relative">
         <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
@@ -16,8 +35,8 @@ export default function AboutStory() {
           <div>
             <SectionTitle
               align="left"
-              eyebrow="Who We Are"
-              title="A Brand Born from Nature"
+              eyebrow="Our Story"
+              title="Born from a Simple Wish: Something Honest"
             />
 
             <motion.div
@@ -28,25 +47,53 @@ export default function AboutStory() {
               className="mt-6 space-y-4 text-base leading-relaxed text-berry-700/80 sm:text-lg"
             >
               <p>
-                Orahva Pure is a natural wellness brand offering premium-quality
-                plant-based powders. We celebrate the beauty of nature through
-                botanical powders inspired by purity, simplicity and mindful living.
+                It began with a question many of us ask while standing in front of
+                a shelf: what is actually in this? Long lists of names we cannot
+                pronounce, promises we cannot check. We wanted something simpler,
+                for ourselves and for the people we love.
               </p>
               <p>
-                Our collection includes Neem, Moringa, Rose Petal, Orange Peel and
-                Blue Pea Butterfly powders. Each one is prepared with care to keep
-                its natural colour, aroma and character.
+                So we went back to what has always worked. Leaves, petals, peels
+                and flowers, dried with patience and ground with care, with
+                nothing added and nothing hidden.
               </p>
               <p>
-                Based in Kolkata, we believe that the best ingredients need nothing
-                extra, so we keep our products simple, honest and close to nature.
+                It has not been easy. Getting it right takes patience: finding
+                good raw material, drying it properly and never settling for
+                &ldquo;good enough&rdquo;. Every powder from Kolkata carries that
+                effort.
+              </p>
+              <p>
+                Today, Orahva Pure is a handful of simple powders. Tomorrow, we
+                dream bigger, and we are building towards it one honest batch at a
+                time.
               </p>
             </motion.div>
 
+            {/* Pull quote */}
+            <motion.blockquote
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.7, delay: 0.2 }}
+              className="relative mt-8 rounded-2xl border-l-4 border-gold-400 bg-blush-50 py-5 pl-6 pr-5"
+            >
+              <Quote
+                aria-hidden="true"
+                size={28}
+                className="absolute right-4 top-3 text-gold-400/40"
+                strokeWidth={1.2}
+              />
+              <p className="font-heading text-xl italic leading-snug text-berry-600 sm:text-2xl">
+                If we would not use it in our own homes, we will not send it to
+                yours.
+              </p>
+            </motion.blockquote>
+
             <div className="mt-8 flex flex-wrap gap-4">
               {[
-                { icon: Leaf, label: "100% Plant-Based" },
-                { icon: Sprout, label: "5 Botanical Powders" },
+                { icon: Leaf, label: "Plant-Based, Always" },
+                { icon: Sprout, label: "5 Simple Powders" },
               ].map(({ icon: Icon, label }) => (
                 <span
                   key={label}
@@ -72,7 +119,7 @@ export default function AboutStory() {
               {!imageFailed ? (
                 <img
                   src="/images/about.png"
-                  alt="Fresh botanical leaves and petals being prepared"
+                  alt="Fresh leaves and flowers laid out in soft daylight"
                   loading="lazy"
                   onError={() => setImageFailed(true)}
                   className="h-full w-full object-cover"
@@ -84,6 +131,32 @@ export default function AboutStory() {
               )}
             </div>
           </motion.div>
+        </div>
+
+        {/* Three beats: problem, effort, vision */}
+        <div className="mt-16 grid gap-5 md:grid-cols-3 lg:mt-24 lg:gap-6">
+          {beats.map(({ icon: Icon, label, text }, index) => (
+            <motion.div
+              key={label}
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-40px" }}
+              transition={{ duration: 0.7, delay: index * 0.14 }}
+              className="group relative rounded-3xl border border-blush-200 bg-cream-50 p-7 shadow-card transition-all duration-500 hover:-translate-y-2 hover:border-gold-400/60 hover:shadow-soft"
+            >
+              <span className="absolute right-5 top-3 font-heading text-5xl font-semibold text-blush-200/80">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <span className="flex h-14 w-14 items-center justify-center rounded-full border border-gold-400/60 text-berry-600 transition-all duration-500 group-hover:bg-berry-600 group-hover:text-gold-300">
+                <Icon size={24} strokeWidth={1.4} />
+              </span>
+              <h3 className="mt-5 text-2xl font-semibold">{label}</h3>
+              <span className="my-3 block h-px w-10 bg-gold-400 transition-all duration-500 group-hover:w-20" />
+              <p className="text-sm leading-relaxed text-berry-700/75 sm:text-base">
+                {text}
+              </p>
+            </motion.div>
+          ))}
         </div>
       </div>
     </section>

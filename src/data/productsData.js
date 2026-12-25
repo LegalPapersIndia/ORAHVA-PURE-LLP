@@ -13,7 +13,7 @@ export const products = [
     description:
       "Neem has been part of Indian households for generations. Our neem powder is made from carefully selected leaves, shade dried and finely ground so that you receive nothing but pure, natural neem.",
     benefits: [
-      "100% natural, single-ingredient powder",
+      "Naturally made, single-ingredient powder",
       "Traditionally valued in everyday self-care rituals",
       "Fine texture that mixes easily",
       "No added colours or preservatives",
@@ -42,7 +42,7 @@ export const products = [
     description:
       "Moringa is often called the miracle tree. Our moringa powder is made from fresh, hand picked leaves that are shade dried and milled into a soft, vibrant green powder.",
     benefits: [
-      "100% pure moringa leaf powder",
+      "Pure moringa leaf powder, nothing added",
       "Rich natural green colour and fresh aroma",
       "Easy to add to daily routines",
       "No fillers, no artificial additives",
@@ -100,7 +100,7 @@ export const products = [
     description:
       "We dry premium orange peels naturally and grind them into a fine powder that keeps the bright, uplifting citrus aroma. A simple ingredient with many everyday uses.",
     benefits: [
-      "100% natural orange peel",
+      "Made from real orange peel",
       "Fresh citrus aroma",
       "Fine, smooth texture",
       "No additives or preservatives",
@@ -119,17 +119,18 @@ export const products = [
     price: null,
     packSizes: [],
   },
-  {
+   {
     id: 5,
     slug: "blue-pea-powder",
-    name: "Blue Pea Butterfly Powder",
+    name: "Blue Pea Butterfly Flower Powder",
+    shortName: "Blue Pea",
     tagline: "A touch of natural blue magic",
     shortDescription:
       "Finely ground butterfly pea flower powder that gives a stunning natural blue colour.",
     description:
       "Butterfly pea flowers are known for their striking blue colour. We gently dry the flowers and mill them into a fine powder that adds natural colour to drinks and recipes.",
     benefits: [
-      "Made from 100% butterfly pea flowers",
+      "Made purely from butterfly pea flowers",
       "Beautiful natural blue colour",
       "Turns purple with a drop of lemon",
       "No artificial colouring",

@@ -1,11 +1,11 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Leaf, MapPin, Mail, Phone, ArrowUp } from "lucide-react";
-import { siteConfig} from "../../config/siteConfig";
+import { Leaf, MapPin, Mail, Phone, Users, ArrowUp } from "lucide-react";
+import { siteConfig } from "../../config/siteConfig";
 import { products } from "../../data/productsData";
 import SocialLinks from "../common/SocialLinks";
 
-// Drop a light (cream / gold) logo at public/images/logo-light.png to replace the text logo
+// Logo image at public/images/logo.png (brand name text is always shown beside it)
 const LOGO_SRC = "/images/logo.png";
 
 export default function Footer() {
@@ -28,7 +28,7 @@ export default function Footer() {
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1.1fr_1.4fr] lg:gap-10">
           {/* Brand */}
           <div>
-                        <Link
+            <Link
               to="/"
               aria-label={`${siteConfig.brandName} home`}
               className="inline-flex items-center gap-3.5"
@@ -47,7 +47,8 @@ export default function Footer() {
                 </span>
               )}
 
-              <span className="font-heading text-2xl font-semibold uppercase tracking-[0.3em] text-cream-50 sm:text-3xl">
+              {/* Brand name font comes from --font-brand in index.css */}
+              <span className="font-brand text-2xl font-semibold uppercase tracking-[0.22em] text-cream-50 sm:text-3xl">
                 Orahva
               </span>
             </Link>
@@ -58,8 +59,6 @@ export default function Footer() {
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-cream-100/70">
               {siteConfig.description}
             </p>
-
-            
 
             {/* Social media */}
             <SocialLinks className="mt-7" />
@@ -115,6 +114,20 @@ export default function Footer() {
                   {siteConfig.phoneDisplay}
                 </a>
               </li>
+
+              {/* Partner number (shown only when set in siteConfig.js) */}
+              {siteConfig.partnerPhone && (
+                <li className="flex items-center gap-3">
+                  <Users size={18} className="shrink-0 text-gold-400" />
+                  <a
+                    href={`tel:+${siteConfig.partnerPhone}`}
+                    className="transition-colors hover:text-gold-300"
+                  >
+                    {siteConfig.partnerPhoneDisplay || siteConfig.partnerPhone}
+                  </a>
+                </li>
+              )}
+
               <li className="flex items-center gap-3">
                 <Mail size={18} className="shrink-0 text-gold-400" />
                 <a
