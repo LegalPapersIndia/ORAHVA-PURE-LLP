@@ -10,7 +10,7 @@ export const siteConfig = {
 
   // Partner contact card on the Contact page (shown only when partnerPhone is filled)
   partnerName: "Call us",
-  partnerPhone: "+91 9903510763", // digits only with country code, e.g. "919XXXXXXXXX"
+  partnerPhone: "+919903510763", // digits only with country code, e.g. "919XXXXXXXXX"
   partnerPhoneDisplay: "+91 9903510763", // e.g. "+91 9XXXX XXXXX"
 
   email: "orahvapure@gmail.com",

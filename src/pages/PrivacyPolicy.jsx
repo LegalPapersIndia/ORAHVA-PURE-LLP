@@ -31,7 +31,7 @@ const sections = [
   {
     title: "5. Third-Party Services",
     content: [
-      "Our website uses third-party services such as WhatsApp (for communication), Google Maps (to show our location) and Google Fonts (for typography). These services have their own privacy policies and may collect technical data such as your IP address when you use them.",
+      "Our website uses third-party services such as WhatsApp (for communication) and Google Fonts (for typography). These services have their own privacy policies and may collect technical data such as your IP address when you use them.",
       "Our social media links open external platforms (Instagram and Facebook) that are governed by their own policies.",
     ],
   },
@@ -119,8 +119,14 @@ export default function PrivacyPolicy() {
                     <span className="font-semibold text-berry-600">Phone / WhatsApp: </span>
                     {siteConfig.phoneDisplay}
                   </li>
+                  {siteConfig.partnerPhone && (
+                    <li>
+                      <span className="font-semibold text-berry-600">Alternate Number: </span>
+                      {siteConfig.partnerPhoneDisplay}
+                    </li>
+                  )}
                   <li>
-                    <span className="font-semibold text-berry-600">Address: </span>
+                    <span className="font-semibold text-berry-600">Location: </span>
                     {siteConfig.address}
                   </li>
                 </ul>
