@@ -9,9 +9,9 @@ export const siteConfig = {
   phoneDisplay: "+91 82760 68185",
 
   // Partner contact card on the Contact page (shown only when partnerPhone is filled)
-  partnerName: "Partner",
-  partnerPhone: "", // digits only with country code, e.g. "919XXXXXXXXX"
-  partnerPhoneDisplay: "", // e.g. "+91 9XXXX XXXXX"
+  partnerName: "Call us",
+  partnerPhone: "+91 9903510763", // digits only with country code, e.g. "919XXXXXXXXX"
+  partnerPhoneDisplay: "+91 9903510763", // e.g. "+91 9XXXX XXXXX"
 
   email: "orahvapure@gmail.com",
   city: "Kolkata, West Bengal",

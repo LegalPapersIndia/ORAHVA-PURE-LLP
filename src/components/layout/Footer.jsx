@@ -6,7 +6,7 @@ import { products } from "../../data/productsData";
 import SocialLinks from "../common/SocialLinks";
 
 // Logo image at public/images/logo.png (brand name text is always shown beside it)
-const LOGO_SRC = "/images/logo.png";
+const LOGO_SRC = "/images/logo1.png";
 
 export default function Footer() {
   const [logoFailed, setLogoFailed] = useState(false);

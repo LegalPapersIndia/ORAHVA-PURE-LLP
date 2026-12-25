@@ -5,7 +5,7 @@ import { Menu, X, MessageCircle, Leaf } from "lucide-react";
 import { siteConfig, getWhatsAppLink } from "../../config/siteConfig";
 
 // Logo image at public/images/logo.png (brand name text is always shown beside it)
-const LOGO_SRC = "/images/logo.png";
+const LOGO_SRC = "/images/logo1.png";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
