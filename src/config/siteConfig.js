@@ -10,8 +10,8 @@ export const siteConfig = {
 
   // Partner contact card on the Contact page (shown only when partnerPhone is filled)
   partnerName: "Call us",
-  partnerPhone: "+919903510763", // digits only with country code, e.g. "919XXXXXXXXX"
-  partnerPhoneDisplay: "+91 9903510763", // e.g. "+91 9XXXX XXXXX"
+  partnerPhone: "+917595902445", // digits only with country code, e.g. "919XXXXXXXXX"
+  partnerPhoneDisplay: "+91 7595902445", // e.g. "+91 9XXXX XXXXX"
 
   email: "orahvapure@gmail.com",
   city: "Kolkata, West Bengal",
@@ -19,8 +19,8 @@ export const siteConfig = {
 
   // Replace these generic links with the client's real profile links
   socialLinks: [
-    { name: "Instagram", url: "https://www.instagram.com/" },
-    { name: "Facebook", url: "https://www.facebook.com/" },
+    { name: "Instagram", url: "https://www.instagram.com/orahvapure?evlk=MzZkNGxrOHRlcmw4" },
+    { name: "Facebook", url: "https://www.facebook.com/share/1SsCVV3WSo/" },
     // { name: "X", url: "https://x.com/" },
     // { name: "LinkedIn", url: "https://www.linkedin.com/" },
   ],
